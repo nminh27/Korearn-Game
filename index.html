@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한글 마을 (Hangul Maeul) — Korean World Builder</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <div id="hud-root">
+    <header id="top-hud"></header>
+    <div id="decor-banner" style="display: none;"></div>
+    <div id="toast-container"></div>
+    <footer id="bottom-hud"></footer>
+  </div>
+
+  <aside id="blueprint-drawer"></aside>
+  <div id="modal-root"></div>
+
+  <div id="welcome-overlay">
+    <div class="welcome-card">
+      <div style="font-size: 38px; margin-bottom: 6px;">🏯✨</div>
+      <h1 class="welcome-title">한글 마을 · Hangul Maeul</h1>
+      <p style="font-weight: 700; color: #2a7b76; margin: 4px 0 10px 0;">
+        2.5D Isometric Korean World-Building Adventure
+      </p>
+      <p style="font-size: 14px; line-height: 1.55; color: #5d4e42; margin: 0 0 12px 0;">
+        Explore four Korean worlds, gather Korean-labeled resources, and restore
+        <strong>12 Korean landmarks</strong> in each realm to unlock the next world!
+      </p>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; text-align: left; font-size: 12.5px; background: #fff; padding: 12px; border-radius: 14px; border: 1px solid rgba(164,134,96,0.3);">
+        <div><strong>🚶 Move:</strong> <code>WASD</code> / Arrows / Click map</div>
+        <div><strong>🌿 Collect &amp; Build:</strong> <code>E</code> / <code>Space</code> or Click</div>
+        <div><strong>🔊 Audio:</strong> Click any word to hear Korean</div>
+        <div><strong>🧠 Study Mode:</strong> Toggle <code>발음</code> &amp; <code>뜻</code> hints</div>
+      </div>
+      <button class="welcome-btn" id="btn-start-game">시작하기 · Start Exploring</button>
+    </div>
+  </div>
+
+  <script defer src="src/core/namespace.js"></script>
+  <script defer src="src/core/state.js"></script>
+  <script defer src="src/data/hangulGuide.js"></script>
+  <script defer src="src/data/world1.js"></script>
+  <script defer src="src/data/world2.js"></script>
+  <script defer src="src/data/world3.js"></script>
+  <script defer src="src/data/world4.js"></script>
+  <script defer src="src/engine/iso.js"></script>
+  <script defer src="src/engine/terrainRenderer.js"></script>
+  <script defer src="src/engine/structureRenderer.js"></script>
+  <script defer src="src/engine/audio.js"></script>
+  <script defer src="src/engine/player.js"></script>
+  <script defer src="src/engine/game.js"></script>
+  <script defer src="src/ui/hud.js"></script>
+  <script defer src="src/ui/blueprintPanel.js"></script>
+  <script defer src="src/ui/codexModal.js"></script>
+  <script defer src="src/main.js"></script>
+</body>
+</html>
